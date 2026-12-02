@@ -245,6 +245,17 @@ allocations:
       - start: 8000000
         size: 3001
 
+  whatoblock:
+    org: Whatoblock
+    name: Whatoblock IP threat feeds
+    url: https://whatoblock.com
+    note: "[Whatoblock IP threat feeds](https://whatoblock.com/blocklist-integrations#suricata)"
+    engine:
+      - suricata
+    ranges:
+      - start: 9000000
+        size: 10000
+
   assoechap/stalkerware-indicators:
     org: Echap
     name: Echap Stalkerware Indicators

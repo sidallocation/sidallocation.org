@@ -28,6 +28,7 @@
 | 5000000-5000213     | Etnetera a.s.         | [Etnetera aggressive IP blacklist](https://security.etnetera.cz/feeds/etn_aggressive.rules)                     |
 | 6000000-6099999     | Julioliraup           | [Antiphishing](https://github.com/julioliraup/Antiphishing)                                                     |
 | 8000000-8003000     | CrowdStrike           | [CrowdStrike](https://www.crowdstrike.com/products/faq/) - reported usage, pending validation                   |
+| 9000000-9009999     | Whatoblock            | [Whatoblock IP threat feeds](https://whatoblock.com/blocklist-integrations#suricata)                            |
 | 9555000-9954999     | Wybot SAS             | [Wybot Cybersecurity](https://www.wybot-cybersecurite.com/)                                                     |
 | 9955000-9959999     | Pb-22                 | [Pb-22 Open Suricata feed](https://github.com/Pb-22/Network_Detections/tree/main/feed) - BSD-3-Clause           |
 | 10000000-11999999   | Positive Technologies | [PT Security Attack Detection Team ruleset](https://github.com/ptresearch/AttackDetection#sid-range)            |
