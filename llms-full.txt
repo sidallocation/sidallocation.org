@@ -1,0 +1,324 @@
+# SID Allocation — Complete Agent Reference
+
+> Canonical registry of Suricata/Snort SID range allocations.
+> This is the authoritative SID registry — the original ET allocation page redirects here.
+> Source: https://sidallocation.org/allocations.yml
+> Generated: 2026-12-07
+> Request new range: https://github.com/sidallocation/sidallocation.org/issues/new?template=new-allocation.yml
+
+## How to Use This File
+
+- To find who owns a SID: search for the range containing that number
+- To pick SIDs for a new ruleset: use 1000000-1999999 (local) or request an allocation
+- To check availability: see the "Unallocated Gaps" section
+- Ranges are listed in ascending order by start SID
+- Numbers use no separators for easy parsing (e.g. 3000000 not 3,000,000)
+- Engine field: explicit when declared by the vendor; "(assumed)" when not specified in the registry
+
+## Allocated Ranges
+
+### 1000000-1999999 | local
+- Name: Reserved for local use. Put your custom rules in this range.
+- Range: 1000000-1999999 (1000000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 2000000-2103999 | Emerging Threats
+- Name: Emerging Threats Open
+- Range: 2000000-2103999 (104000 SIDs)
+- URL: https://community.emergingthreats.net/
+- Engine: snort, suricata (assumed)
+
+### 2200000-2299999 | OISF
+- Name: Suricata Engine Rules
+- Range: 2200000-2299999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 2400000-2609999 | Emerging Threats
+- Name: Emerging Threats Open
+- Range: 2400000-2609999 (210000 SIDs)
+- URL: https://community.emergingthreats.net/
+- Engine: snort, suricata (assumed)
+
+### 2610000-2619999 | Travis Green
+- Name: Hunting Ruleset
+- Range: 2610000-2619999 (10000 SIDs)
+- URL: https://github.com/travisbgreen/hunting-rules
+- Engine: snort, suricata (assumed)
+
+### 2700000-2799999 | Emerging Threats
+- Name: Emerging Threats
+- Range: 2700000-2799999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 2800000-2899999 | Emerging Threats
+- Name: Emerging Threats Pro
+- Range: 2800000-2899999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 3000000-3099999 | Corelight
+- Name: Corelight
+- Range: 3000000-3099999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 3100000-3199999 | Stamus Networks
+- Name: Stamus Networks
+- Range: 3100000-3199999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 3200000-3299999 | DCSO
+- Name: DCSO
+- Range: 3200000-3299999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 3300000-3399999 | Pawpatrules
+- Name: PAW Patrules
+- Range: 3300000-3399999 (100000 SIDs)
+- Engine: suricata
+
+### 3400000-3499999 | Aleksi Bovellan
+- Name: Aleksi Bovellan
+- Range: 3400000-3499999 (100000 SIDs)
+- Engine: suricata
+
+### 3500000-3509999 | The Hunters Ledger
+- Name: The Hunters Ledger Detection Feed
+- Range: 3500000-3509999 (10000 SIDs)
+- URL: https://the-hunters-ledger.com/
+- Engine: suricata
+
+### 3510000-3519999 | OffSeq
+- Name: OffSeq Mirage Feed
+- Range: 3510000-3519999 (10000 SIDs)
+- URL: https://github.com/offseq/mirage-feed
+- Engine: suricata
+
+### 3600000-3609999 | Echap
+- Name: Echap Stalkerware Indicators
+- Range: 3600000-3609999 (10000 SIDs)
+- URL: https://github.com/AssoEchap/stalkerware-indicators
+- Engine: suricata
+
+### 3700000-3799999 | DERSec
+- Name: DERSec (DER Security Corp)
+- Range: 3700000-3799999 (100000 SIDs)
+- URL: https://dersec.io
+- Engine: suricata
+
+### 3800000-3819999 | ThreatDefence
+- Name: Agentic Attack Detections
+- Range: 3800000-3819999 (20000 SIDs)
+- URL: https://github.com/ThreatDefence/agentic-attack-detections
+- Engine: suricata
+
+### 4000000-4099999 | ExtraHop
+- Name: ExtraHop
+- Range: 4000000-4099999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 4100000-4199999 | BI.ZONE
+- Name: BI.ZONE
+- Range: 4100000-4199999 (100000 SIDs)
+- URL: https://bi.zone/eng/catalog/services/soc/
+- Engine: suricata
+
+### 4200000-4299999 | Vectra AI
+- Name: Vectra AI
+- Range: 4200000-4299999 (100000 SIDs)
+- URL: https://www.vectra.ai/
+- Engine: suricata
+
+### 5000000-5000213 | Etnetera a.s.
+- Name: Etnetera a.s.
+- Range: 5000000-5000213 (214 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 6000000-6099999 | Julioliraup
+- Name: Julioliraup Antiphishing
+- Range: 6000000-6099999 (100000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 8000000-8003000 | CrowdStrike
+- Name: CrowdStrike
+- Range: 8000000-8003000 (3001 SIDs)
+- URL: https://www.crowdstrike.com/products/faq/
+- Engine: snort, suricata
+
+### 9555000-9954999 | Wybot SAS
+- Name: Wybot SAS
+- Range: 9555000-9954999 (400000 SIDs)
+- Engine: suricata
+
+### 9955000-9959999 | Pb-22
+- Name: Pb-22 Open Suricata feed
+- Range: 9955000-9959999 (5000 SIDs)
+- URL: https://github.com/Pb-22/Network_Detections
+- Engine: suricata
+
+### 10000000-11999999 | Positive Technologies
+- Name: Positive Technologies Attack Detection Team ruleset
+- Range: 10000000-11999999 (2000000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 12000000-12999999 | IPFire
+- Name: IPFire DBL
+- Range: 12000000-12999999 (1000000 SIDs)
+- URL: https://www.ipfire.org/dbl/
+- Engine: snort, suricata
+
+### 27990000-27999999 | jpgview
+- Name: DOH rules
+- Range: 27990000-27999999 (10000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 80000000-89999999 | Abuse.ch
+- Name: Abuse.ch URLhaus
+- Range: 80000000-89999999 (10000000 SIDs)
+- URL: https://urlhaus.abuse.ch/
+- Engine: suricata
+
+### 90000000-99999999 | Abuse.ch
+- Name: Abuse.ch ThreatFox
+- Range: 90000000-99999999 (10000000 SIDs)
+- URL: https://threatfox.abuse.ch/
+- Engine: suricata
+
+### 100000000-199999999 | Emerging Threats
+- Name: Emerging Threats
+- Range: 100000000-199999999 (100000000 SIDs)
+- Engine: snort, suricata (assumed)
+
+### 222000000-222999999 | Second Security
+- Name: Second Security
+- Range: 222000000-222999999 (1000000 SIDs)
+- URL: https://second.security
+- Engine: snort, suricata
+
+### 900500000-900699999 | Abuse.ch
+- Name: Abuse.ch Feodo Tracker
+- Range: 900500000-900699999 (200000 SIDs)
+- URL: https://feodotracker.abuse.ch/
+- Engine: snort, suricata
+
+### 902200000-906200096 | Abuse.ch
+- Name: Abuse.ch SSLBL
+- Range: 902200000-906200096 (4000097 SIDs)
+- URL: https://sslbl.abuse.ch/
+- Engine: snort, suricata
+
+## Unallocated Gaps
+
+Ranges not assigned to any organization (available for new allocations):
+
+- 2104000-2199999 (96000 SIDs)
+- 2300000-2399999 (100000 SIDs)
+- 2620000-2699999 (80000 SIDs)
+- 2900000-2999999 (100000 SIDs)
+- 3520000-3599999 (80000 SIDs)
+- 3610000-3699999 (90000 SIDs)
+- 3820000-3999999 (180000 SIDs)
+- 4300000-4999999 (700000 SIDs)
+- 5000214-5999999 (999786 SIDs)
+- 6100000-7999999 (1900000 SIDs)
+- 8003001-9554999 (1551999 SIDs)
+- 9960000-9999999 (40000 SIDs)
+- 13000000-27989999 (14990000 SIDs)
+- 28000000-79999999 (52000000 SIDs)
+- 200000000-221999999 (22000000 SIDs)
+- 223000000-900499999 (677500000 SIDs)
+- 900700000-902199999 (1500000 SIDs)
+
+## Requesting a New Allocation
+
+File a request: https://github.com/sidallocation/sidallocation.org/issues/new?template=new-allocation.yml
+
+The form asks for: organization name, number of SIDs needed, links to your project/rules,
+and which engine(s) you target (Suricata, Snort, or both).
+
+Sizing guidance:
+- Small feed or personal project: 5000-10000 SIDs
+- Mid-size commercial or community ruleset: 100000 SIDs
+- Large-scale feed (e.g. IOC-based with auto-generated rules): 1000000+ SIDs
+- When in doubt, request 100000 — ranges can be extended later
+
+## Quick Lookup Guide
+
+- SID < 1000000: legacy/unregistered (treat with caution)
+- SID 1000000-1999999: local custom rules (safe for testing and private use)
+- SID 2000000-2899999: Emerging Threats ecosystem + OISF engine events
+- SID 3000000-3999999: community and commercial vendors
+- SID 4000000-4999999: ExtraHop, BI.ZONE, Vectra AI
+- SID 5000000-9999999: smaller allocations (Etnetera, Julioliraup, CrowdStrike, Wybot, Pb-22)
+- SID 10000000-11999999: Positive Technologies
+- SID 12000000-12999999: IPFire
+- SID 27990000-27999999: jpgview DOH rules
+- SID 80000000-99999999: Abuse.ch (URLhaus, ThreatFox)
+- SID 100000000-199999999: Emerging Threats (extended range)
+- SID 222000000-222999999: Second Security
+- SID 900000000+: Abuse.ch (Feodo Tracker, SSLBL)
+
+## Rule Conventions
+
+Standard keyword ordering: msg -> content/matching keywords -> classtype -> sid -> rev
+
+msg naming convention: "VENDOR CATEGORY Description"
+  Examples: "ET MALWARE Known Bot CnC", "CORELIGHT DCE/RPC Suspicious Call"
+
+Every rule must include: msg, sid, rev, classtype (or at minimum msg, sid, rev).
+
+Suricata-specific notes:
+- fast_pattern is case-sensitive (unlike Snort)
+- Do not mix packet keywords (dsize, flags) with stream keywords (http.*)
+- urilen in Suricata uses inclusive range semantics (differs from Snort)
+- http_header and http_cookie are split buffers in Suricata
+
+## Suricata Resources
+
+Fetch these when you need deeper context. Each link includes when to use it.
+
+### Writing Rules
+- Rule syntax basics: https://docs.suricata.io/en/latest/rules/intro.html
+  → Fetch when: starting a new rule or unfamiliar with Suricata rule structure
+- Meta keywords (msg, sid, classtype): https://docs.suricata.io/en/latest/rules/meta.html
+  → Fetch when: setting rule metadata, choosing classtype or priority
+- Payload keywords (content, pcre): https://docs.suricata.io/en/latest/rules/payload-keywords.html
+  → Fetch when: writing content matches, byte tests, or PCRE patterns
+- HTTP keywords: https://docs.suricata.io/en/latest/rules/http-keywords.html
+  → Fetch when: writing rules that inspect HTTP traffic (most common use case)
+- Flow and flowbits: https://docs.suricata.io/en/latest/rules/flow-keywords.html
+  → Fetch when: rules need state tracking or multi-rule detection chains
+- Xbits (cross-flow state): https://docs.suricata.io/en/latest/rules/xbits.html
+  → Fetch when: detecting behavior across separate connections (per-host tracking)
+- Transforms: https://docs.suricata.io/en/latest/rules/transforms.html
+  → Fetch when: matching encoded/normalized content (base64, URL-encoded, etc.)
+- Datasets: https://docs.suricata.io/en/latest/rules/datasets.html
+  → Fetch when: matching against IP/domain/hash blocklists or IOC collections
+- Header keywords: https://docs.suricata.io/en/latest/rules/header-keywords.html
+  → Fetch when: matching on IP/TCP/UDP/ICMP header fields
+- Suricata vs Snort differences: https://docs.suricata.io/en/latest/rules/differences-from-snort.html
+  → Fetch when: writing rules that must work on both engines or porting Snort rules
+
+### Tuning and Triage
+- Thresholding and suppression: https://docs.suricata.io/en/latest/rules/thresholding.html
+  → Fetch when: tuning noisy rules or setting alert rate limits
+- EVE JSON output: https://docs.suricata.io/en/latest/output/eve/eve-json-output.html
+  → Fetch when: parsing alert logs or understanding Suricata event structure
+- Multi-buffer matching: https://docs.suricata.io/en/latest/rules/multi-buffer-matching.html
+  → Fetch when: rules need to match across multiple DNS queries or HTTP headers (Suricata 7+)
+
+### Operations
+- suricata-update: https://suricata-update.readthedocs.io/en/latest/
+  → Fetch when: managing rule sources, enabling/disabling rulesets
+- YAML configuration: https://docs.suricata.io/en/latest/configuration/index.html
+  → Fetch when: configuring the Suricata engine
+- Performance tuning: https://docs.suricata.io/en/latest/performance/index.html
+  → Fetch when: optimizing Suricata for high-traffic environments
+
+### Testing
+- suricata-verify: https://github.com/OISF/suricata-verify
+  → Fetch when: writing or running rule tests (pcap + rules + expected output)
+
+### Community
+- OISF Suricata Forum: https://forum.suricata.io/
+- Forum agent guide: https://forum.suricata.io/llms.txt
+- ET rule categories: https://community.emergingthreats.net/t/et-ruleset-categories/48
+- Suricata source: https://github.com/OISF/suricata
