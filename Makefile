@@ -1,2 +1,2 @@
 all:
-	@./generate.py > index.md
+	@./generate.py

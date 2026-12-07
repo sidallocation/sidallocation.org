@@ -1,0 +1,62 @@
+# SID Allocation
+
+> The community registry for Suricata and Snort signature ID (SID) range
+> allocations. Managed by the SID Allocation working group to prevent SID
+> collisions across rulesets. This is the canonical SID registry — the
+> original ET SID allocation page now redirects here.
+
+Base URL: https://sidallocation.org/
+
+## About This Site
+
+- [Allocation Table](https://sidallocation.org/): Human-readable SID allocation table
+- [allocations.yml](https://raw.githubusercontent.com/sidallocation/sidallocation.org/gh-pages/allocations.yml): Machine-readable allocation data (YAML, source of truth)
+- [Agent Reference](https://sidallocation.org/llms-full.txt): Complete SID allocation reference — all ranges, computed gaps, lookup heuristics, and rule conventions
+- [Request a New Allocation](https://github.com/sidallocation/sidallocation.org/issues/new?template=new-allocation.yml): GitHub issue form for new SID range requests
+
+## Key Facts
+
+- SIDs 1000000-1999999: reserved for local/custom rules (use these for testing)
+- SIDs 2200000-2299999: Suricata engine events (NOT for detection rules)
+- Always check this registry before choosing a SID range for a new ruleset
+- The allocations.yml file is the source of truth; the website table is generated from it
+- To look up who owns a SID or find unallocated gaps, fetch the [Agent Reference](https://sidallocation.org/llms-full.txt)
+
+## Suricata Rule Authoring
+
+Fetch these when writing or reviewing Suricata rules:
+
+- [Rule Syntax Introduction](https://docs.suricata.io/en/latest/rules/intro.html): Rule structure, action, header, and keyword basics
+- [Meta Keywords](https://docs.suricata.io/en/latest/rules/meta.html): msg, sid, rev, classtype, priority — required for every rule
+- [Payload Keywords](https://docs.suricata.io/en/latest/rules/payload-keywords.html): content, pcre, byte_test — core matching primitives
+- [HTTP Keywords](https://docs.suricata.io/en/latest/rules/http-keywords.html): Sticky buffers for HTTP inspection (http.uri, http.host, http.method, etc.)
+- [Flow and Flowbits](https://docs.suricata.io/en/latest/rules/flow-keywords.html): Flow direction, state tracking, multi-rule detection chains
+- [Xbits](https://docs.suricata.io/en/latest/rules/xbits.html): Cross-flow state tracking (per-host, per-IP-pair behavior detection)
+- [Transforms](https://docs.suricata.io/en/latest/rules/transforms.html): base64_decode, url_decode, dotprefix, to_sha256 — normalize before matching
+- [Datasets](https://docs.suricata.io/en/latest/rules/datasets.html): Match against large IP/domain/hash collections (blocklists, IOC sets)
+- [Multi-Buffer Matching](https://docs.suricata.io/en/latest/rules/multi-buffer-matching.html): Suricata 7+ — matching across multiple instances of the same buffer type
+- [Header Keywords](https://docs.suricata.io/en/latest/rules/header-keywords.html): IP/TCP/UDP/ICMP header matching (ttl, flags, fragbits, window)
+- [Thresholding and Suppression](https://docs.suricata.io/en/latest/rules/thresholding.html): Alert tuning — threshold, limit, detection_filter
+- [Suricata vs Snort Differences](https://docs.suricata.io/en/latest/rules/differences-from-snort.html): Critical for cross-engine rules — fast_pattern case sensitivity, urilen, http_header split
+
+## Suricata Operations
+
+Fetch these when managing rule deployment, tuning, or reading alerts:
+
+- [Rule Management](https://docs.suricata.io/en/latest/rule-management/index.html): suricata-update overview
+- [suricata-update](https://suricata-update.readthedocs.io/en/latest/): Rule source management — list-sources, enable-source, modify/disable rules
+- [EVE JSON Output](https://docs.suricata.io/en/latest/output/eve/eve-json-output.html): Alert event structure — needed for triage and log parsing
+- [YAML Configuration](https://docs.suricata.io/en/latest/configuration/index.html): Suricata engine configuration
+- [Performance Tuning](https://docs.suricata.io/en/latest/performance/index.html): Optimization and resource management
+
+## Testing and Validation
+
+- [suricata-verify](https://github.com/OISF/suricata-verify): Official test framework — each test is a directory with pcap + rules + expected output
+
+## Community
+
+- [OISF Suricata Forum](https://forum.suricata.io/): Official Discourse — categories for Rules, Help, Developers
+- [Suricata Forum Agent Guide](https://forum.suricata.io/llms.txt): The forum's own llms.txt with agent conduct rules and search guidance
+- [ET Rule Categories](https://community.emergingthreats.net/t/et-ruleset-categories/48): Emerging Threats classification categories
+- [Suricata GitHub](https://github.com/OISF/suricata): Engine source, issues, and pull requests
+- [suricata-update GitHub](https://github.com/OISF/suricata-update): Rule management tool source
