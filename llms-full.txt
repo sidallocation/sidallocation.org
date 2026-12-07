@@ -137,6 +137,12 @@
 - Range: 6000000-6099999 (100000 SIDs)
 - Engine: snort, suricata (assumed)
 
+### 6100000-6109999 | Whatoblock
+- Name: Whatoblock IP Threat Feeds
+- Range: 6100000-6109999 (10000 SIDs)
+- URL: https://whatoblock.com/
+- Engine: suricata
+
 ### 8000000-8003000 | CrowdStrike
 - Name: CrowdStrike
 - Range: 8000000-8003000 (3001 SIDs)
@@ -218,7 +224,7 @@ Ranges not assigned to any organization (available for new allocations):
 - 3820000-3999999 (180000 SIDs)
 - 4300000-4999999 (700000 SIDs)
 - 5000214-5999999 (999786 SIDs)
-- 6100000-7999999 (1900000 SIDs)
+- 6110000-7999999 (1890000 SIDs)
 - 8003001-9554999 (1551999 SIDs)
 - 9960000-9999999 (40000 SIDs)
 - 13000000-27989999 (14990000 SIDs)

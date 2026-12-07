@@ -129,6 +129,17 @@ allocations:
       - start: 6000000
         size: 100000
 
+  whatoblock:
+    org: Whatoblock
+    name: Whatoblock IP Threat Feeds
+    url: https://whatoblock.com/
+    note: "[Whatoblock](https://whatoblock.com/) - Scanner IPs, botnet C2 servers, and IP threat feeds"
+    engine:
+      - suricata
+    ranges:
+      - start: 6100000
+        size: 10000
+
   positivetechnologies:
     org: Positive Technologies
     name: Positive Technologies Attack Detection Team ruleset
