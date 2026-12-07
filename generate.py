@@ -2,8 +2,9 @@
 #
 # SPDX-License-Identifier: MIT
 
+import os
 import sys
-from datetime import date, timezone
+from datetime import date
 
 import yaml
 
@@ -182,7 +183,7 @@ Fetch these when managing rule deployment, tuning, or reading alerts:
 
 
 def generate_llms_full_txt(allocations, gaps):
-    today = date.today().isoformat()
+    today = os.environ.get("GENERATE_DATE", date.today().isoformat())
     lines = []
 
     lines.append(f"""\
