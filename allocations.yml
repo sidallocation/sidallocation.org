@@ -310,3 +310,15 @@ allocations:
     ranges:
       - start: 12000000
         size: 1000000
+
+  second-security:
+    org: Second Security
+    name: Second Security
+    url: https://second.security
+    note: "[Second Security](https://second.security)"
+    engine:
+      - snort
+      - suricata
+    ranges:
+      - start: 222000000
+        size: 1000000
