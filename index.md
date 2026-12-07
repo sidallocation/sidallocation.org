@@ -19,6 +19,7 @@
 | 3400000-3499999     | Aleksi Bovellan       | [NMAP Ruleset](https://github.com/aleksibovellan/opnsense-suricata-nmaps)                                       |
 | 3500000-3509999     | The Hunters Ledger    | [The Hunters Ledger](https://the-hunters-ledger.com/) - Community threat-intelligence Suricata feed (CC BY 4.0) |
 | 3510000-3519999     | OffSeq                | [Mirage Feed](https://github.com/offseq/mirage-feed) - OffSeq honeypot threat-intel feed (CC BY 4.0)            |
+| 3520000-3529999     | NetAPI                | [NetAPI](https://netapi.com/) - Compromised IPs, phishing domains, and malware sinkhole data (CC BY 4.0)        |
 | 3600000-3609999     | Echap                 | [Echap Stalkerware Indicators](https://github.com/AssoEchap/stalkerware-indicators)                             |
 | 3700000-3799999     | DERSec                | [DERSec](https://dersec.io)                                                                                     |
 | 3800000-3819999     | ThreatDefence         | [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections)                         |

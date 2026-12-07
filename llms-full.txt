@@ -92,6 +92,12 @@
 - URL: https://github.com/offseq/mirage-feed
 - Engine: suricata
 
+### 3520000-3529999 | NetAPI
+- Name: NetAPI Compromised Lists
+- Range: 3520000-3529999 (10000 SIDs)
+- URL: https://netapi.com/
+- Engine: suricata
+
 ### 3600000-3609999 | Echap
 - Name: Echap Stalkerware Indicators
 - Range: 3600000-3609999 (10000 SIDs)
@@ -213,7 +219,7 @@ Ranges not assigned to any organization (available for new allocations):
 - 2300000-2399999 (100000 SIDs)
 - 2620000-2699999 (80000 SIDs)
 - 2900000-2999999 (100000 SIDs)
-- 3520000-3599999 (80000 SIDs)
+- 3530000-3599999 (70000 SIDs)
 - 3610000-3699999 (90000 SIDs)
 - 3820000-3999999 (180000 SIDs)
 - 4300000-4999999 (700000 SIDs)
