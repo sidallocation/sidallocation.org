@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [gh-pages]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml pytest
+
+      - name: Verify generated files are up to date
+        run: |
+          GENERATE_DATE=$(grep -oP '(?<=Generated: )\d{4}-\d{2}-\d{2}' llms-full.txt) \
+            python generate.py
+          git diff --exit-code index.md llms.txt llms-full.txt
+
+      - name: Run tests
+        run: pytest test_llms.py -q
