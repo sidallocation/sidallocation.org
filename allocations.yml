@@ -233,6 +233,17 @@ allocations:
       - start: 3510000
         size: 10000
 
+  netapi:
+    org: NetAPI
+    name: NetAPI Compromised Lists
+    url: https://netapi.com/
+    note: "[NetAPI](https://netapi.com/) - Compromised IPs, phishing domains, and malware sinkhole data (CC BY 4.0)"
+    engine:
+      - suricata
+    ranges:
+      - start: 3520000
+        size: 10000
+
   crowdstrike:
     org: CrowdStrike
     name: CrowdStrike
