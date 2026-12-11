@@ -244,6 +244,17 @@ allocations:
       - start: 3520000
         size: 10000
 
+  jamesbrine:
+    org: James Brine
+    name: James Brine Suricata Rules
+    url: https://jamesbrine.com.au/
+    note: "[James Brine Suricata Rules](https://jamesbrine.com.au/) - CVE detections based on observed honeypot traffic"
+    engine:
+      - suricata
+    ranges:
+      - start: 7000000
+        size: 10000
+
   crowdstrike:
     org: CrowdStrike
     name: CrowdStrike
