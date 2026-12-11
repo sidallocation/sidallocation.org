@@ -28,6 +28,7 @@
 | 4200000-4299999     | Vectra AI             | [Vectra AI](https://www.vectra.ai/)                                                                             |
 | 5000000-5000213     | Etnetera a.s.         | [Etnetera aggressive IP blacklist](https://security.etnetera.cz/feeds/etn_aggressive.rules)                     |
 | 6000000-6099999     | Julioliraup           | [Antiphishing](https://github.com/julioliraup/Antiphishing)                                                     |
+| 7000000-7009999     | James Brine           | [James Brine Suricata Rules](https://jamesbrine.com.au/) - CVE detections based on observed honeypot traffic    |
 | 8000000-8003000     | CrowdStrike           | [CrowdStrike](https://www.crowdstrike.com/products/faq/) - reported usage, pending validation                   |
 | 9000000-9009999     | Whatoblock            | [Whatoblock IP threat feeds](https://whatoblock.com/blocklist-integrations#suricata)                            |
 | 9555000-9954999     | Wybot SAS             | [Wybot Cybersecurity](https://www.wybot-cybersecurite.com/)                                                     |
