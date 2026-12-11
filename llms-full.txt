@@ -3,7 +3,7 @@
 > Canonical registry of Suricata/Snort SID range allocations.
 > This is the authoritative SID registry — the original ET allocation page redirects here.
 > Source: https://sidallocation.org/allocations.yml
-> Generated: 2026-12-07
+> Generated: 2026-12-11
 > Request new range: https://github.com/sidallocation/sidallocation.org/issues/new?template=new-allocation.yml
 
 ## How to Use This File
@@ -149,6 +149,12 @@
 - URL: https://www.crowdstrike.com/products/faq/
 - Engine: snort, suricata
 
+### 9000000-9009999 | Whatoblock
+- Name: Whatoblock IP threat feeds
+- Range: 9000000-9009999 (10000 SIDs)
+- URL: https://whatoblock.com
+- Engine: suricata
+
 ### 9555000-9954999 | Wybot SAS
 - Name: Wybot SAS
 - Range: 9555000-9954999 (400000 SIDs)
@@ -225,7 +231,8 @@ Ranges not assigned to any organization (available for new allocations):
 - 4300000-4999999 (700000 SIDs)
 - 5000214-5999999 (999786 SIDs)
 - 6100000-7999999 (1900000 SIDs)
-- 8003001-9554999 (1551999 SIDs)
+- 8003001-8999999 (996999 SIDs)
+- 9010000-9554999 (545000 SIDs)
 - 9960000-9999999 (40000 SIDs)
 - 13000000-27989999 (14990000 SIDs)
 - 28000000-79999999 (52000000 SIDs)
