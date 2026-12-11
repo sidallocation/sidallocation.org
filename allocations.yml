@@ -256,6 +256,17 @@ allocations:
       - start: 8000000
         size: 3001
 
+  jamesbrine:
+    org: James Brine
+    name: James Brine Suricata Rules
+    url: https://jamesbrine.com.au/
+    note: "[James Brine](https://jamesbrine.com.au/) - honeypot-derived CVE exploitation rules ([jb-suricata-rules](https://github.com/referefref/jb-suricata-rules))"
+    engine:
+      - suricata
+    ranges:
+      - start: 7000000
+        size: 10000
+
   whatoblock:
     org: Whatoblock
     name: Whatoblock IP threat feeds
